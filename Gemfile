@@ -24,7 +24,7 @@ gem "puma", "~> 7.2"
 
 # Monitoring
 gem "datadog"
-gem "rails_semantic_logger", "~> 5.2"
+gem "rails_semantic_logger", "~> 5.3"
 gem "yabeda-prometheus", "~> 0.9"
 gem "yabeda-puma-plugin", "~> 0.9"
 gem "yabeda-rails", "~> 0.11"
@@ -70,7 +70,7 @@ group :test do
   gem "brakeman"
   gem "bundler-audit"
 
-  gem "rspec-rails", "~> 8.0.4"
+  gem "rspec-rails", "~> 8.1.0"
 
   gem "simplecov", require: false
 
