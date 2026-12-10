@@ -24,7 +24,7 @@ gem "puma", "~> 8.1"
 
 # Monitoring
 gem "datadog"
-gem "rails_semantic_logger", "~> 5.3"
+gem "rails_semantic_logger", "~> 5.4"
 gem "yabeda-prometheus", "~> 0.9"
 gem "yabeda-puma-plugin", "~> 0.9"
 gem "yabeda-rails", "~> 0.11"
