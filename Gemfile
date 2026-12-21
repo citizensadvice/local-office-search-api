@@ -20,7 +20,7 @@ gem "aws-sdk-s3"
 gem "tod"
 
 # Use the Puma web server [https://github.com/puma/puma]
-gem "puma", "~> 8.1"
+gem "puma", "~> 8.2"
 
 # Monitoring
 gem "datadog"
