@@ -22,7 +22,7 @@ jobs:
           python-version: '3.13'
 
       - name: Configure AWS Credentials
-        uses: aws-actions/configure-aws-credentials@dc15517bef6b1d2dbba9c6871a971c61ecfbc08e
+        uses: aws-actions/configure-aws-credentials@789683517d297d8e6dae7a179e3ab5483a61a739
         with:
           role-to-assume: arn:aws:iam::979633842206:role/LocalOfficeSearchApiDeployment
           role-session-name: local-office-search-api-trivy-scan
@@ -30,7 +30,7 @@ jobs:
 
       - name: ECR login
         id: ecr-login
-        uses: aws-actions/amazon-ecr-login@7290e214a610b32bc0eef81748948b6d466a8783
+        uses: aws-actions/amazon-ecr-login@4e2d8e39d7a39068ab482ed3757ebcfbe06f5e47
         with:
           registry-type: private
 
